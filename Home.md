@@ -4,6 +4,7 @@ Velkomið í Wiki fyrir tölvuleikjagerð verkefni 5! Hér er allur nauðsynlegu
 
 ## Efnisyfirlit
 
+1. [Github Pages](#Github-Pages)
 1. [Varða](#varða)
 2. [Útgáfa og smíð](#útgáfa-og-smíð)
 3. [Tímamælingar](#tímamælingar)
@@ -12,10 +13,13 @@ Velkomið í Wiki fyrir tölvuleikjagerð verkefni 5! Hér er allur nauðsynlegu
 6. [Athugsemdir í kóða á íslensku](#athugsemdir-í-kóða-á-íslensku)
 7. [Söfn, kennsluefni og eignir](#söfn-kennsluefni-og-eignir)
 8. [Samantekt og næstu skref](#samantekt-og-næstu-skref)
+## Github Pages
+Github Pages sýnir alla virkni og hvað leikurinn snýst um þú getur fundið vefsíðuna hér: [Github Pages](https://larusarmann.github.io/FORR3FL05EU/)
+
 
 ## Varða
 
-Varða fyrir verkefni 5 er lokið og sýnir allar verkeiningar (issues) sem voru unnar. Þú getur skoðað nákvæma lista yfir lokið verkefni hér: [Varða - Verkefni 5](https://github.com/larusarmann/FORR3FL05EU/milestone/5)
+Varða fyrir verkefni 5 er lokið og sýnir allar verkeiningar (issues) sem voru unnar. Þú getur skoðað nákvæma lista yfir lokið verkefni hér: [Varða - Verkefni 5](https://github.com/larusarmann/FORR3FL05EU/milestone/3)
 
 ## Útgáfa og smíð
 
