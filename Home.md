@@ -27,7 +27,7 @@ Nýjasta útgáfa leiksins, ásamt smíð (build) fyrir viðeigandi stýriborð,
 
 ## Tímamælingar
 
-Allar tímamælingar á verkeiningum (issues) innan vörðunnar (milestone) má finna í eftirfarandi Clockify tímayfirliti: [Clockify Tímayfirlit](https://clockify.me/your-report-link)
+Allar tímamælingar á verkeiningum (issues) innan vörðunnar (milestone) má finna í eftirfarandi Clockify tímayfirliti: [Clockify Tímayfirlit](https://app.clockify.me/shared/643ea1410aa50d2b46d14755)
 
 ## Myndband af leikjaspilun
 
@@ -39,18 +39,19 @@ GitHub geymslan sem inniheldur öll gögn (kóða, grafík og aðrar skrár) fyr
 
 ## Athugsemdir í kóða á íslensku
 
-Allar kóðaskrár (C#) í verkefninu innihalda athugsemdir á íslensku sem útskýra hluti og virkni í leik. Skoðaðu kóðann í [GitHub Repository](https://github.com/larusarmann/FORR3FL05EU).
+Allar kóðaskrár (C#) í verkefninu innihalda athugsemdir á íslensku sem útskýra hluti og virkni í leik. Skoðaðu kóðann í [Skrifturnar](https://github.com/larusarmann/FORR3FL05EU/wiki/Skrifturnar).
 
 ## Söfn, kennsluefni og eignir
 
 Hér er listi yfir söfn, kennsluefni og eignir sem notast var við í gerð leiksins:
 
-1. [Safn 1](https://www.example.com/museum1)
-2. [Kennsluefni 1](https://www.example.com/tutorial1)
-3. [Eign 1](https://www.example.com/asset1)
-4. [Eign 2](https://www.example.com/asset2)
+# Assetsin sem ég notaði
 
-(Bættu við fleiri ef þörf krefur)
+1. [hljóð (Casual Game Sfx pack)](https://assetstore.unity.com/packages/audio/sound-fx/free-casual-game-sfx-pack-54116)
+2. [Items (Pixel Art Icon Pack)](https://assetstore.unity.com/packages/2d/gui/icons/pixel-art-icon-pack-rpg-158343)
+3. [Skrímsli (Pixel Monster Pack)](https://assetstore.unity.com/packages/2d/characters/pixel-monster-pack-75508)
+4. [Tileset (Forest Asset Pack)](https://assetstore.unity.com/packages/2d/characters/tiny-platformer-forest-asset-pack-156299)
+
 
 ## Samantekt og næstu skref
 
